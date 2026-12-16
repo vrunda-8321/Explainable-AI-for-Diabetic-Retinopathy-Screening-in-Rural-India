@@ -30,10 +30,10 @@ Built-in print and report export utilities (`printUtility.js`, `report_service.p
 
 Tech Stack
 
-Frontend:** React, TypeScript/JavaScript, Vite, CSS (`src/App.tsx`, `vite.config.ts`)[cite: 8]
-Backend:** Python, FastAPI, SQLAlchemy, Alembic (`backend/app/main.py`, `backend/alembic/`)[cite: 8]
-Machine Learning & Computer Vision:** Retina preprocessing transforms, custom quality checks, deep learning classification, and Grad-CAM explainability (`backend/app/ml/`)[cite: 8]
-Deployment & Testing:** Docker, Docker Compose, Pytest (`docker-compose.yml`, `Dockerfile.frontend`, `backend/tests/`)[cite: 8]
+Frontend: React, TypeScript/JavaScript, Vite, CSS (`src/App.tsx`, `vite.config.ts`)
+Backend: Python, FastAPI, SQLAlchemy, Alembic (`backend/app/main.py`, `backend/alembic/`)
+Machine Learning & Computer Vision:** Retina preprocessing transforms, custom quality checks, deep learning classification, and Grad-CAM explainability (`backend/app/ml/`)
+Deployment & Testing: Docker, Docker Compose, Pytest (`docker-compose.yml`, `Dockerfile.frontend`, `backend/tests/`)
 
 
 
