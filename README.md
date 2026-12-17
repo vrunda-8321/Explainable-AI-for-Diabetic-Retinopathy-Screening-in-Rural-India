@@ -1,7 +1,5 @@
 
 
-View app: https://ai.studio/apps/fe94d7dd-db9d-4510-af50-3c1771eb9bd3
-
 ## Run Locally
 
 **Prerequisites:**  Node.js
